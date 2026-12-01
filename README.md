@@ -129,7 +129,7 @@ Las siguientes imágenes muestran los diferentes sectores y la evolución de la 
 ## Integrantes del proyecto
 
 - **Integrante 1:** Juan camilo Blandon Beltran
-- **Integrante 2:** [Nombre completo]
+- **Integrante 2:** Luis Alejandro Gil Florez
 
 ---
 
