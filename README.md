@@ -119,10 +119,10 @@ Las siguientes imágenes muestran los diferentes sectores y la evolución de la 
 | Sector | Evidencia |
 |---|---|
 | Sector 1 – Patio de Contención | ![Sector 1](Sector%201.png) |
-| Sector 2 – Laboratorio de Energía | ![Sector 2](Sector2.png) |
-| Sector 3 – Zona de Distorsión | ![Sector 3](Sector3.png) |
-| Sector 4 – Reactor Cronológico | ![Sector 4](Sector4.png) |
-| Sector 5 – Núcleo Cromático | ![Sector 5](sector5.png) |
+| Sector 2 – Laboratorio de Energía | ![Sector 2](Sector 2.png) |
+| Sector 3 – Zona de Distorsión | ![Sector 3](Sector 3.png) |
+| Sector 4 – Reactor Cronológico | ![Sector 4](Sector 4.jpg) |
+| Sector 5 – Núcleo Cromático | ![Sector 5](Sector 5.jpg) |
 
 ---
 
